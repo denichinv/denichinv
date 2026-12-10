@@ -34,16 +34,13 @@ A bilingual website for a boutique wellness studio offering Pilates Reformer and
 
 🌐 [Live app](https://workoutroutinebuilder.netlify.app/)
 
-A weekly training planner with an exercise library backed by a Node.js API and Turso database.
+A seven-day workout planner with a searchable exercise library and editable sets and reps.
 
-- Seven-day planning with editable sets and reps.
-- Weekly plans saved in LocalStorage.
-- Express API for listing, adding, deleting, and importing exercises.
-- Exercise-library storage migrated from SQLite to Turso, with validated inputs and parameterized queries.
-- Netlify frontend configured to proxy API requests to Render.
-- Jest and React Testing Library tests, with a GitHub Actions test workflow.
+- Added Google sign-in so users can save a personal exercise library and weekly plan to Turso. Guest plans stay in the browser.
+- Built an Express API for managing and importing exercises, with input validation and parameterized SQL. Migrated exercise storage from local SQLite to Turso.
+- Deployed the frontend on Netlify and the API on Render. GitHub Actions runs the Jest and React Testing Library tests.
 
-**Tech:** React · JavaScript · Tailwind CSS · Node.js · Express · Turso/libSQL · Jest · Netlify · Render
+**Tech stack** · React · JavaScript · Tailwind CSS · Node.js · Express · Turso (libSQL)
 
 ### [DevQuiz](https://github.com/denichinv/quiz-app)
 
